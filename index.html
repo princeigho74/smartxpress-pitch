@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SmartXpress Device – Pitch Deck</title>
+  <meta name="description" content="SmartXpress Device: The African device that detects car faults in 60 seconds." />
+  <meta property="og:title" content="SmartXpress Device – Pitch Deck" />
+  <meta property="og:description" content="The African device that detects car faults in 60 seconds." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --card: 255 255 255; --bg: 248 250 252; --ink: 15 23 42; --accent: 37 99 235; }
+    html, body { height: 100%; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji','Segoe UI Emoji'; }
+    .slide { min-height: 100vh; scroll-snap-align: start; }
+    .snap { scroll-snap-type: y mandatory; }
+    .tag { border: 1px solid rgba(15,23,42,.08); }
+    .glass { background: rgba(255,255,255,.7); backdrop-filter: blur(8px); }
+    .muted { color: rgb(100,116,139); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <!-- Sticky Header -->
+  <header class="fixed top-0 inset-x-0 z-50 glass">
+    <div class="mx-auto max-w-6xl px-4 py-3 flex items-center gap-3">
+      <div class="flex items-center gap-2">
+        <!-- Simple logo mark -->
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-blue-600">
+          <path d="M12 2l4 4-4 4-4-4 4-4Z" fill="currentColor"/>
+          <path d="M4 14l4-4 4 4-4 4-4-4Z" fill="currentColor" opacity=".6"/>
+          <path d="M12 10l4 4 4-4-4-4-4 4Z" fill="currentColor" opacity=".3"/>
+        </svg>
+        <span class="font-semibold">SmartXpress Device</span>
+      </div>
+      <nav class="ml-auto hidden md:flex items-center gap-4 text-sm">
+        <a href="#title" class="hover:text-blue-600">Home</a>
+        <a href="#problem" class="hover:text-blue-600">Problem</a>
+        <a href="#solution" class="hover:text-blue-600">Solution</a>
+        <a href="#market" class="hover:text-blue-600">Market</a>
+        <a href="#product" class="hover:text-blue-600">Product</a>
+        <a href="#model" class="hover:text-blue-600">Business</a>
+        <a href="#traction" class="hover:text-blue-600">Traction</a>
+        <a href="#team" class="hover:text-blue-600">Team</a>
+        <a href="#financials" class="hover:text-blue-600">Financials</a>
+        <a href="#cta" class="hover:text-blue-600">CTA</a>
+      </nav>
+      <button id="printBtn" class="ml-3 px-3 py-1.5 text-sm rounded-xl border border-slate-200 hover:border-blue-600 hover:text-blue-700">Download PDF</button>
+    </div>
+  </header>
+
+  <!-- Slides -->
+  <main class="snap overflow-y-auto h-screen" id="deck">
+    <!-- Title Slide -->
+    <section id="title" class="slide grid place-items-center px-6 pt-24">
+      <div class="mx-auto max-w-4xl text-center">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs tag bg-white">African AutoTech • Diagnostics</span>
+        <h1 class="mt-6 text-4xl md:text-6xl font-extrabold tracking-tight">SmartXpress Device</h1>
+        <p class="mt-3 text-xl md:text-2xl text-slate-600">The African device that detects car faults in <span class="font-semibold text-blue-700">60 seconds</span>.</p>
+        <p class="mt-6 text-slate-600">For Mechanics • Car Owners • Auto Electricians</p>
+        <div class="mt-10 flex items-center justify-center gap-3">
+          <a href="#cta" class="px-5 py-3 rounded-2xl bg-blue-600 text-white hover:bg-blue-700 shadow">Invest / Partner</a>
+          <a href="#product" class="px-5 py-3 rounded-2xl bg-white border border-slate-200 hover:border-blue-600">See the Product</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem -->
+    <section id="problem" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">Problem</h2>
+          <ul class="mt-6 space-y-3 text-lg text-slate-700 list-disc pl-5">
+            <li>Delays in vehicle fault detection lead to <strong>longer repair times</strong>, <strong>higher costs</strong>, and <strong>safety risks</strong>.</li>
+            <li>Workshops often rely on <strong>trial-and-error</strong> troubleshooting.</li>
+            <li>Imported diagnostic tools are <strong>expensive</strong> and not tailored to African conditions.</li>
+            <li>Nigeria and Africa have millions of car owners served by <strong>massive mechanical and electrical workshops</strong>, yet diagnostics remain inefficient.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <p class="muted text-sm">Illustration</p>
+          <div class="mt-2 aspect-[4/3] w-full rounded-xl bg-slate-100 grid place-items-center text-slate-500">
+            <span>Workshop Queue • Delays • Costs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section id="solution" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">Solution — SmartXpress Device</h2>
+          <ul class="mt-6 space-y-3 text-lg text-slate-700 list-disc pl-5">
+            <li>Detects car faults in <strong>under 60 seconds</strong>.</li>
+            <li><strong>Portable</strong>, <strong>affordable</strong>, and <strong>easy to use</strong> for mechanics, auto electricians, and car owners.</li>
+            <li>Designed for the <strong>African automobile market</strong>.</li>
+            <li>Reduces downtime, costs, and safety risks.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <p class="muted text-sm">How it works</p>
+          <ol class="mt-2 list-decimal pl-5 text-slate-700 space-y-2">
+            <li>Plug into OBD port.</li>
+            <li>Run quick diagnostic scan.</li>
+            <li>See fault codes + recommended fixes.</li>
+          </ol>
+          <div class="mt-4 text-sm text-slate-500">Optional: mobile app for history, maintenance alerts, and AI guidance.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Opportunity -->
+    <section id="market" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold">Market Opportunity</h2>
+        <div class="mt-6 grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl shadow p-6">
+            <p class="muted text-sm">Primary Market</p>
+            <h3 class="mt-2 font-semibold">Nigeria</h3>
+            <p class="mt-2">Massive population of car owners, dense networks of <strong>mechanical and electrical workshops</strong>, and growing transport fleets.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <p class="muted text-sm">Continental Scale</p>
+            <h3 class="mt-2 font-semibold">Africa-wide</h3>
+            <p class="mt-2">Tens of millions of vehicles across Africa; strong demand for <strong>fast, reliable diagnostics</strong>.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <p class="muted text-sm">Industry</p>
+            <h3 class="mt-2 font-semibold">Auto Aftermarket</h3>
+            <p class="mt-2">Large and growing servicing sector; workshops and fleets need <strong>lower downtime</strong> and <strong>predictable maintenance</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Demo / Concept -->
+    <section id="product" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">Product Concept</h2>
+          <ul class="mt-6 space-y-3 text-lg text-slate-700 list-disc pl-5">
+            <li>Handheld device connects to a vehicle's OBD port.</li>
+            <li>Runs a rapid scan; shows faults and fixes in seconds.</li>
+            <li>Supports updates, repairs, and renewals over device lifecycle.</li>
+            <li>Future: mobile app for detailed reporting and subscriptions.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <p class="muted text-sm">Prototype / Mockup</p>
+          <div class="mt-2 aspect-video rounded-xl bg-slate-100 grid place-items-center text-slate-500">
+            <span>Add your device image here (img/device.png)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Model -->
+    <section id="model" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold">Business Model</h2>
+        <div class="mt-6 grid md:grid-cols-4 gap-6">
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Device Sales</h3>
+            <p class="mt-2 text-slate-700">One-time purchase of SmartXpress hardware.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Updating</h3>
+            <p class="mt-2 text-slate-700">Paid software updates and feature unlocks.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Repairs</h3>
+            <p class="mt-2 text-slate-700">Device repair & maintenance services.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Renewals</h3>
+            <p class="mt-2 text-slate-700">Annual renewal plans & premium app subscription.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Traction -->
+    <section id="traction" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">Traction</h2>
+          <ul class="mt-6 space-y-3 text-lg text-slate-700 list-disc pl-5">
+            <li>Development is <strong>50% complete</strong> (coding stage).</li>
+            <li>Early feedback indicates strong usability and accuracy potential.</li>
+            <li>Partnerships with individuals in progress; founder maintains majority stake.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <p class="muted text-sm">Milestones</p>
+          <ul class="mt-2 text-slate-700 space-y-2 list-disc pl-5">
+            <li>Prototype firmware core completed</li>
+            <li>OBD-II parsing module in progress</li>
+            <li>Initial UX for app dashboard drafted</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl">
+        <h2 class="text-3xl md:text-4xl font-bold">Team</h2>
+        <div class="mt-6 grid md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Happy Igho Umukoro</h3>
+            <p class="text-sm muted">Founder & Major Stakeholder</p>
+            <p class="mt-2">Leads product vision, partnerships, and go-to-market.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Advisors (Planned)</h3>
+            <p class="mt-2">Automobile engineers, embedded systems, and IoT specialists.</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-6">
+            <h3 class="font-semibold">Partners</h3>
+            <p class="mt-2">Distribution & pilot workshops (in discussion).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Financials & Roadmap -->
+    <section id="financials" class="slide px-6 pt-24">
+      <div class="mx-auto max-w-6xl grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold">Financials & Roadmap</h2>
+          <ul class="mt-6 space-y-3 text-lg text-slate-700 list-disc pl-5">
+            <li><strong>Funding Ask:</strong> ₦100,000,000+ to launch commercially in Nigeria and begin Africa-wide scale.</li>
+            <li><strong>Use of Funds:</strong> Finalize hardware & software, manufacturing, distribution, marketing.</li>
+            <li><strong>Year 1:</strong> Complete development; pilot with 500 mechanics.</li>
+            <li><strong>Year 2:</strong> Nationwide rollout; 5,000 devices distributed.</li>
+            <li><strong>Year 3:</strong> Expand across Africa; introduce subscription app.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6">
+          <p class="muted text-sm">Simple Projection (Illustrative)</p>
+          <div class="mt-2 text-sm text-slate-600">
+            <p>Yr1: Pilot revenue from device sales</p>
+            <p>Yr2: Scale hardware + begin subscriptions</p>
+            <p>Yr3: Mix of hardware + recurring revenue</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="slide px-6 pt-24 pb-24">
+      <div class="mx-auto max-w-4xl text-center">
+        <h2 class="text-3xl md:text-4xl font-bold">Call to Action</h2>
+        <p class="mt-4 text-lg text-slate-700">We are seeking ₦100,000,000+ in seed investment and strategic partnerships to bring SmartXpress to market.</p>
+        <div class="mt-8 flex items-center justify-center gap-3">
+          <a href="#" class="px-5 py-3 rounded-2xl bg-blue-600 text-white hover:bg-blue-700 shadow">Invest / Partner</a>
+          <a href="#title" class="px-5 py-3 rounded-2xl bg-white border border-slate-200 hover:border-blue-600">Back to Top</a>
+        </div>
+        <p class="mt-10 text-sm text-slate-500">Contact: happyroyal74@gmail.com · +234 806 520 2102</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Controls -->
+  <div class="fixed bottom-4 inset-x-0 z-50">
+    <div class="mx-auto max-w-3xl px-4">
+      <div class="flex items-center justify-between rounded-2xl bg-white/90 border border-slate-200 shadow-lg p-2">
+        <div class="hidden md:flex items-center gap-2 text-xs text-slate-500">
+          <span class="tag rounded-xl px-2 py-1">← / → to navigate</span>
+          <span class="tag rounded-xl px-2 py-1">Click sections in the header</span>
+          <span class="tag rounded-xl px-2 py-1">Print to PDF for submission</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="prevBtn" class="px-3 py-2 rounded-xl border border-slate-200 hover:border-blue-600">Prev</button>
+          <button id="nextBtn" class="px-3 py-2 rounded-xl bg-blue-600 text-white hover:bg-blue-700">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Simple slide navigation
+    const sections = Array.from(document.querySelectorAll('.slide'));
+    const nextBtn = document.getElementById('nextBtn');
+    const prevBtn = document.getElementById('prevBtn');
+    const printBtn = document.getElementById('printBtn');
+
+    function currentIndex() {
+      const y = window.scrollY + window.innerHeight / 2;
+      return sections.findIndex(s => {
+        const r = s.getBoundingClientRect();
+        const top = r.top + window.scrollY;
+        const bottom = top + r.height;
+        return y >= top && y < bottom;
+      });
+    }
+
+    function scrollToIndex(i) {
+      if (i < 0 || i >= sections.length) return;
+      sections[i].scrollIntoView({ behavior: 'smooth' });
+    }
+
+    nextBtn.addEventListener('click', () => scrollToIndex(currentIndex() + 1));
+    prevBtn.addEventListener('click', () => scrollToIndex(currentIndex() - 1));
+    printBtn.addEventListener('click', () => window.print());
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') scrollToIndex(currentIndex() + 1);
+      if (e.key === 'ArrowLeft') scrollToIndex(currentIndex() - 1);
+    });
+  </script>
+</body>
+</html>
